@@ -1,0 +1,7 @@
+Starting cGAN training: epochs=200, log_every=50, results_dir=results, models_dir=models
+epoch: 1; G_loss: 0.611223; D_loss: 1.596709
+epoch: 50; G_loss: 0.774106; D_loss: 1.233643
+epoch: 100; G_loss: 0.846836; D_loss: 1.106081
+epoch: 150; G_loss: 0.912993; D_loss: 1.235938
+epoch: 200; G_loss: 0.787154; D_loss: 1.198344
+Training selesai. Hasil disimpan di folder results/ dan models/.
